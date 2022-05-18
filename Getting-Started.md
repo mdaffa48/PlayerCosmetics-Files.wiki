@@ -9,3 +9,12 @@ Soft Dependencies
 - Citizens
 - Oraxen
 - ItemsAdder
+
+# Features
+These are a list of features that should be documented
+
+## Colorable Cosmetics
+### What is colorable cosmetics?
+Colorable Cosmetics is a Player Cosmetics feature where you can choose what colors that you want to be applied on the cosmetics. Want to see the feature in action? Check the video below!
+
+[![Colorable Cosmetics Video Preview](http://img.youtube.com/vi/-L7ep8XuofQ/0.jpg)](http://www.youtube.com/watch?v=-L7ep8XuofQ)
