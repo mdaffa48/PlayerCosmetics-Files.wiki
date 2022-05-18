@@ -1,9 +1,9 @@
 We have brought Oraxen support into Player Cosmetics, now you can use Oraxen items on Player Cosmetics. Let's see some examples of how to use Oraxen id to create an item!
 > The syntax to use Oraxen item is oraxen;(id)
 
-## Examples
 Let's say you have an Oraxen item with ID `pot_with_gold` and you want to use that model for one of your cosmetics. You can do that by simply putting `oraxen;pot_with_gold` on the material value, automatically **Player Cosmetics** will convert that material value into an Oraxen item and you don't need to enter custom model data value anymore.
 > You can also use this feature on any items that are from Player Cosmetics, which means you can use Oraxen item on the cosmetic GUI configuration.
+
 ```yaml
 cosmetic-item:
   material: "oraxen;pot_with_gold"
